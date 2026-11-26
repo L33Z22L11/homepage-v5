@@ -1,5 +1,6 @@
-import homepageConfig, { routeRules } from './homepage.config'
-import packageJson from './package.json'
+import { Features } from 'lightningcss'
+import homepageConfig, { routeRules } from './homepage.config.ts'
+import packageJson from './package.json' with { type: 'json' }
 
 export default defineNuxtConfig({
 	app: {
@@ -10,7 +11,10 @@ export default defineNuxtConfig({
 				{ rel: 'stylesheet', href: 'https://rsms.me/inter/inter.css' },
 			],
 			meta: [
-				{ name: 'author', content: [homepageConfig.author.name, homepageConfig.author.email].filter(Boolean).join(', ') },
+				{
+					name: 'author',
+					content: [homepageConfig.author.name, homepageConfig.author.email].filter(Boolean).join(', '),
+				},
 				{ name: 'color-scheme', content: 'light dark' },
 				{ 'name': 'generator', 'content': `${packageJson.name} ${packageJson.version}`, 'data-github-repo': packageJson.homepage },
 			],
@@ -53,15 +57,15 @@ export default defineNuxtConfig({
 		compatibilityVersion: 5,
 	},
 
-	postcss: {
-		plugins: {
-			'postcss-nested': {},
-		},
-	},
-
 	routeRules,
 
 	vite: {
+		css: {
+			transformer: 'lightningcss',
+			lightningcss: {
+				include: Features.Nesting,
+			},
+		},
 		server: {
 			allowedHosts: true,
 		},

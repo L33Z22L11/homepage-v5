@@ -26,7 +26,9 @@ export const dateTimeFormat = {
 export type dateTimeFormatOptions = keyof typeof dateTimeFormat | Intl.DateTimeFormatOptions
 
 export function toInstantString(date: string | Temporal.ZonedDateTime) {
-	return (typeof date === 'string' ? toZonedTemporal(date) : date).toInstant().toString()
+	return (typeof date === 'string'
+		? toZonedTemporal(date)
+		: date).toInstant().toString()
 }
 
 export function toZonedTemporal(date: string) {
@@ -44,8 +46,12 @@ export function toZonedTemporal(date: string) {
 }
 
 export function toZdtLocaleString(date: string | Temporal.ZonedDateTime, format: dateTimeFormatOptions = 'full') {
-	return (typeof date === 'string' ? toZonedTemporal(date) : date)
-		.toLocaleString(undefined, typeof format === 'string' ? dateTimeFormat[format] : format)
+	return (typeof date === 'string'
+		? toZonedTemporal(date)
+		: date)
+		.toLocaleString(undefined, typeof format === 'string'
+			? dateTimeFormat[format]
+			: format)
 }
 
 /** 检查两个时间相对现在是否相差显著 */

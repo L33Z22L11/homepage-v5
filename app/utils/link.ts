@@ -10,16 +10,11 @@ export function getGhUsername(url?: string) {
 	return url.match(usernameRagex)?.[1] ?? ''
 }
 
-export function getGhAvatar(name: string, options?: Record<string, any>) {
-	if (!options)
-		options = { size: 96 }
-	if (options.preset === 'icon')
-		Object.assign(options, { size: 32, mask: 'circle' })
-	let url = `https://wsrv.nl/?url=github.com/${name}.png`
+// https://docs.webp.se/public-services/github-avatar/
+export function getGhAvatar(name: string, options: { size?: number | null } = { size: 96 }) {
+	let url = `https://avatars-githubusercontent-webp.webp.se/${name}`
 	if (options.size)
-		url += `%3fsize=${options.size}`
-	if (options.mask)
-		url += `&mask=${options.mask}`
+		url += `?s=${options.size}`
 	return url
 }
 

@@ -17,7 +17,9 @@ const props = withDefaults(defineProps<{
 const today = Temporal.Now.plainDateISO()
 const zdt = computed(() => {
 	try {
-		return typeof props.date === 'string' ? toZonedTemporal(props.date) : props.date
+		return typeof props.date === 'string'
+			? toZonedTemporal(props.date)
+			: props.date
 	}
 	catch {
 		return null

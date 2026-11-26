@@ -21,7 +21,9 @@ const img = computed(() => {
 
 // 有图时默认为圆形样式，除非指定为方形
 // 无图时默认为方形样式，除非指定为圆形
-const round = computed(() => img.value ? !props.square : props.round)
+const round = computed(() => img.value
+	? !props.square
+	: props.round)
 
 const tip = computed(() => {
 	if (!props.link)

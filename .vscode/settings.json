@@ -29,7 +29,7 @@
     "svelte",
     "json",
     "yaml",
-    "markdown",
+    "markdown"
   ],
   "iconify.inplace": false,
   "js/ts.tsdk.path": "node_modules/typescript/lib",

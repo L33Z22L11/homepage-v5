@@ -77,13 +77,13 @@ mark {
 	transition: 0.2s;
 	animation: line-spread 0.5s;
 
-	@keyframes line-spread {
-		from { background-size: 0 0.3em; }
-	}
-
 	&:hover {
 		background-size: 100% 50%;
 	}
+}
+
+@keyframes line-spread {
+	from { background-size: 0 0.3em; }
 }
 
 :where(.iconify) {

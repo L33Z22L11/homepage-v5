@@ -22,14 +22,14 @@ defineProps<{ label?: string }>()
 	gap: 1rem 1.5rem;
 	margin: 3em 0.5rem 1em;
 
-	>.z-field-label {
+	> .z-field-label {
 		text-align: end;
 	}
 
 	@media (max-width: 768px) {
 		grid-template-columns: 1fr;
 
-		>.z-field-label {
+		> .z-field-label {
 			text-align: start;
 		}
 	}

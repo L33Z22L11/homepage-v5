@@ -3,7 +3,7 @@
   "type": "module",
   "version": "4.7.0",
   "private": true,
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@12.14.0",
   "homepage": "https://github.com/L33Z22L11/homepage-v5",
   "scripts": {
     "postinstall": "nuxt prepare",
@@ -38,7 +38,7 @@
     "@antfu/eslint-config": "catalog:quality",
     "@zinkawaii/eslint-config-css": "catalog:quality",
     "eslint": "catalog:quality",
-    "postcss-nested": "catalog:framework",
+    "lightningcss": "catalog:framework",
     "typescript": "catalog:framework"
   }
 }

@@ -1,6 +1,9 @@
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
+  sharp: true
+  unrs-resolver: true
+  vue-demi: true
 
 engineStrict: true
 
@@ -15,36 +18,29 @@ trustPolicyExclude:
 
 catalogs:
   framework:
-    nuxt: ^4.5.1
-    pinia: ^4.0.2
-    postcss-nested: ^8.0.0
-    typescript: ^6.0.3
-    vue: ^3.5.40
-    vue-router: ^5.2.0
+    lightningcss: ^1.33.0
+    nuxt: ^4.7.0
+    pinia: ^4.1.0
+    typescript: 6.0.3
+    vue: ^3.5.46
+    vue-router: ^5.5.1
   quality:
-    '@antfu/eslint-config': ^9.2.0
-    '@zinkawaii/eslint-config-css': ^0.5.1
-    eslint: ^10.8.0
+    '@antfu/eslint-config': ^10.0.0
+    '@zinkawaii/eslint-config-css': ^0.5.4
+    eslint: ^10.15.0
   ui:
     '@iconify-json/ri': ^1.2.10
-    '@nuxt/icon': ^2.4.1
-    '@nuxt/image': ^2.1.0
-    '@nuxtjs/color-mode': ^4.0.1
+    '@nuxt/icon': ^2.6.3
+    '@nuxt/image': ^2.2.1
+    '@nuxtjs/color-mode': ^4.1.0
     embla-carousel-autoplay: ^8.6.0
     embla-carousel-vue: ^8.6.0
     embla-carousel-wheel-gestures: ^8.1.0
-    vue-tippy: ^6.7.1
+    vue-tippy: ^6.8.0
   util:
-    '@nuxtjs/seo': ^5.3.6
-    '@pinia/nuxt': ^1.0.1
-    '@vueuse/core': ^14.4.0
-    '@vueuse/nuxt': ^14.4.0
-    fast-xml-parser: ^5.10.1
-    temporal-polyfill: ^1.0.2
-
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - esbuild
-  - sharp
-  - unrs-resolver
-  - vue-demi
+    '@nuxtjs/seo': ^6.0.1
+    '@pinia/nuxt': ^1.0.3
+    '@vueuse/core': ^15.1.0
+    '@vueuse/nuxt': ^15.1.0
+    fast-xml-parser: ^5.12.1
+    temporal-polyfill: ^1.0.8

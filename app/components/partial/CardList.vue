@@ -19,7 +19,9 @@ useEventListener(emblaRef, 'wheel', (e) => {
 	const delta = e.deltaX + (e.shiftKey ? e.deltaY : 0)
 	if (Math.abs(delta) < 80)
 		return
-	delta > 0 ? emblaApi.value?.scrollNext() : emblaApi.value?.scrollPrev()
+	delta > 0
+		? emblaApi.value?.scrollNext()
+		: emblaApi.value?.scrollPrev()
 }, { passive: true })
 </script>
 
@@ -44,7 +46,7 @@ useEventListener(emblaRef, 'wheel', (e) => {
 .z-card-container {
 	display: flex;
 
-	>* {
+	> * {
 		flex-shrink: 0;
 		width: max(20rem, 28%);
 		max-width: 80%;

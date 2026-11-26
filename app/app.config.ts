@@ -37,7 +37,7 @@ export default defineAppConfig({
 			text: 'lpcay',
 		},
 		{
-			img: 'https://wsrv.nl/?url=github.com/zsxcoder.png%3fsize=92',
+			img: 'https://avatars-githubusercontent-webp.webp.se/zsxcoder?s=92',
 			link: 'https://home.zsxcoder.top/',
 			text: '钟神秀',
 		},
